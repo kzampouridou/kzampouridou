@@ -1,6 +1,8 @@
 ## Konstantina Zampouridou👋
 
-B.Sc
+🎓 M.Sc. in Applied Bioinformatics and Data Analysis | INAB | CERTH | DUTh
+
+🔬 B.Sc. in Molecular Biology and Genetics | DUTh
 <!--
 **kzampouridou/kzampouridou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
